@@ -1,43 +1,75 @@
-// Sass modules
-@use "sass:color";
-
-// Global styling & resets
-* {
-	margin: 0;
-	padding: 0;
-}
-
 body {
-	margin-bottom: 0;
+	margin: 0;
+	background: var(--c-base);
+	color: var(--c-ink);
+	font-family: var(--f-body);
+	font-weight: 300;
+	font-size: 17px;
+	line-height: 1.7;
 }
 
-a,
-a:link,
-a:active {
-	color: color.adjust(#8b9e91, $lightness: 25%, $saturation: 60%);
+a {
+	color: var(--c-link);
 }
 
-a:visited,
 a:hover {
-	color: color.adjust(#554f8c, $lightness: 30%, $saturation: 40%);
+	color: #fff;
 }
 
-.gradient-shift {
-	height: 100dvh;
-	//background: linear-gradient(135deg, #040d17, #1a3c58, #596280, #737b95, #96a09a, #b4bc9f);
-	background: linear-gradient(154deg, rgba(5, 24, 41, 1) 0%, rgba(46, 51, 97, 1) 39%, rgba(85, 79, 140, 1) 73%, rgba(139, 158, 145, 1) 100%);
-	background-size: 150% 150%;
-	animation: gradient-shift 13s ease infinite;
+a:focus-visible,
+button:focus-visible {
+	outline: 3px solid var(--c-accent);
+	outline-offset: 3px;
+	border-radius: 4px;
 }
 
-@keyframes gradient-shift {
-	0% {
-		background-position: 0% 50%;
-	}
-	50% {
-		background-position: 100% 50%;
-	}
-	100% {
-		background-position: 0% 50%;
-	}
+h1,
+h2,
+h3 {
+	font-family: var(--f-head);
+	color: var(--c-heading);
+	text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+	margin: 0;
+}
+
+p {
+	margin: 0;
+}
+
+.skip-link {
+	position: absolute;
+	left: 16px;
+	top: -48px;
+	font-size: 14px;
+}
+.skip-link:focus {
+	top: 8px;
+}
+
+// Buttons
+.btn {
+	display: inline-block;
+	padding: 14px 24px;
+	border-radius: 999px;
+	font-family: var(--f-head);
+	font-weight: 600;
+	text-decoration: none;
+	color: #fff;
+}
+.btn-primary {
+	background: var(--c-primary);
+}
+.btn-primary:hover {
+	background: #5a40c0;
+	color: #fff;
+}
+.btn-outline {
+	border: 1.5px solid var(--c-link);
+	padding: 12.5px 22.5px;
+}
+.btn-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+	margin-top: 8px;
 }

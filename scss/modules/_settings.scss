@@ -1,0 +1,32 @@
+:root {
+	--c-ink: #eef0f6; /* body text */
+	--c-ink-soft: #d3d7e4; /* secondary text, on panels only */
+	--c-ink-muted: #c3c8d8; /* captions, on panels only */
+	--c-heading: #fff;
+	--c-link: #e8e2ff;
+	--c-accent: #d8e8bd; /* pale sky green: labels, focus, active */
+	--c-primary: #6a4fd2; /* heart purple, darkened for contrast */
+	--c-logo-amp: #514b8e;
+	--c-base: #051829;
+	--c-panel: rgba(14, 18, 46, 0.55);
+	--c-line: rgba(255, 255, 255, 0.14);
+
+	--f-head: Poppins, system-ui, sans-serif;
+	--f-body: Merriweather, Georgia, serif;
+
+	--max: 1120px;
+	--gutter: 32px;
+	--radius: 14px;
+}
+
+:root {
+	--black-pearl: #051829;
+	--rhino: #2e3361;
+	--butterfly-bush: #554f8c;
+	--mantle: #8b9e91;
+}
+
+// Import fonts
+//-------------
+// TODO: host these locally
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:opsz,wght@18..144,300..900&family=Poppins:wght@100;400;700;900&display=swap");

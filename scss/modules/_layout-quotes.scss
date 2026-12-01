@@ -1,0 +1,27 @@
+// Testimonials
+//=============
+.quote {
+	margin: 0;
+	padding: 30px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 22px;
+
+	blockquote {
+		margin: 0;
+		font-size: 18px;
+		line-height: 1.65;
+		font-style: italic;
+	}
+
+	figcaption {
+		font-size: 14px;
+		color: var(--c-ink-muted);
+
+		strong {
+			font-family: var(--f-head);
+			color: #fff;
+		}
+	}
+}

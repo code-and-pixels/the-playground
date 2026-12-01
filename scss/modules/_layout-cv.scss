@@ -1,0 +1,68 @@
+// CV
+//===
+.cv {
+	display: flex;
+	gap: 56px;
+	padding: 40px;
+
+	&-roles {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		flex: 2 1 0;
+		min-width: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 32px;
+	}
+}
+
+.role {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+
+	h3 {
+		font-size: 20px;
+	}
+
+	ul {
+		margin: 4px 0 0;
+		padding-left: 20px;
+		color: var(--c-ink-soft);
+		display: flex;
+		flex-direction: column;
+		gap: 4px;
+	}
+
+	li {
+		list-style: disc;
+	}
+
+	&-note {
+		font-size: 14px;
+		color: var(--c-ink-muted);
+	}
+}
+
+.cv-skills {
+	flex: 1 1 0;
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 26px;
+
+	h3 {
+		margin-bottom: 6px;
+	}
+}
+
+// Small screens
+//==============
+@media (max-width: 760px) {
+	.cv {
+		flex-direction: column;
+		padding: 24px;
+		gap: 40px;
+	}
+}
